@@ -269,40 +269,6 @@ fun main() = Jimmy().also { println("Character unlocked: ${it.role}") }
 </tr>
 </table>
 
-<!-- Project: Kotlin Toolkit -->
-<table>
-<tr>
-<td width="100%">
-
-### <a href="https://github.com/tensormind-tech/kotlin-toolkit"><img src="https://img.shields.io/badge/⚙️-kotlin--toolkit-7B2FFF?style=for-the-badge&labelColor=0d0d1a" alt="kotlin-toolkit"/></a>
-
-> #### *"Idiomatic Kotlin Extensions & Jetpack Compose Utilities for Modern Android Development"*
-
-💡 **The Problem:** Android boilerplate around Context resolution, coroutine throttling, debounce modifiers, and Flow collectors leads to code duplication across projects.
-
-🚀 **The Solution:** An open-source, zero-dependency Kotlin library providing lightweight extensions for Flow operators, debounced click handlers, dimension conversions, and safe lifecycle-aware scopes.
-
-<details>
-<summary>🔍 <b>View Details</b></summary>
-<br/>
-
-| Feature | Description |
-|:---|:---|
-| 🌊 Flow Operators | Built-in `throttleFirst`, `debounce`, and safe state emission collectors |
-| 🎨 Compose Helpers | `clickableDebounced` modifiers and animated shimmer effects |
-| 📱 Context & View Extensions | Clean toast utilities, dimension converters (`dpToPx`), and network checks |
-| ⚡ Kotlin 2.0 Ready | Built for modern JVM and Android Gradle plugins |
-
-**Tech:** `Kotlin 2.0` · `Coroutines` · `Flow` · `Jetpack Compose` · `Gradle`
-
-[![View Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tensormind-tech/kotlin-toolkit)
-
-</details>
-
-</td>
-</tr>
-</table>
-
 <!-- Project 2: WriteRight AI -->
 <table>
 <tr>
